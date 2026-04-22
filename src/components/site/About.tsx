@@ -6,7 +6,6 @@ export const About = () => (
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
       <div className="grid items-center gap-16 lg:grid-cols-2">
         <div className="relative">
-          <div className="absolute -left-4 -top-4 h-full w-full border border-gold/40" />
           <img
             src={portrait}
             alt="Profissional especialista em morenas iluminadas"
