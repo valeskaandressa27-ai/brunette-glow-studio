@@ -8,50 +8,60 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Premium beige · brown · gold palette */
+    --background: 36 33% 94%;        /* warm beige */
+    --foreground: 25 30% 12%;        /* deep espresso */
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 36 40% 97%;
+    --card-foreground: 25 30% 12%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 36 40% 97%;
+    --popover-foreground: 25 30% 12%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 25 35% 14%;           /* dark brown / near-black */
+    --primary-foreground: 38 45% 95%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 32 25% 88%;
+    --secondary-foreground: 25 30% 12%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 33 22% 86%;
+    --muted-foreground: 25 15% 35%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 38 45% 55%;            /* warm gold */
+    --accent-foreground: 25 35% 12%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --gold: 38 55% 52%;
+    --gold-light: 42 65% 70%;
+    --gold-dark: 32 50% 35%;
+    --espresso: 22 35% 10%;
+    --beige-deep: 34 28% 82%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 38 45% 95%;
 
-    --radius: 0.5rem;
+    --border: 32 20% 82%;
+    --input: 32 20% 82%;
+    --ring: 38 55% 52%;
+
+    --radius: 0.25rem;
+
+    --gradient-gold: linear-gradient(135deg, hsl(38 60% 60%), hsl(32 55% 42%));
+    --gradient-warm: linear-gradient(180deg, hsl(36 33% 94%), hsl(34 28% 88%));
+    --gradient-overlay: linear-gradient(180deg, hsl(25 35% 8% / 0), hsl(25 35% 8% / 0.7));
+    --shadow-luxe: 0 20px 60px -20px hsl(25 35% 14% / 0.35);
+    --shadow-soft: 0 10px 30px -15px hsl(25 35% 14% / 0.2);
+    --shadow-gold: 0 10px 40px -10px hsl(38 55% 52% / 0.5);
+
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
@@ -101,5 +111,57 @@ All colors MUST be HSL.
 
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.01em;
   }
 }
+
+@layer utilities {
+  .text-gold { color: hsl(var(--gold)); }
+  .bg-gold { background-color: hsl(var(--gold)); }
+  .border-gold { border-color: hsl(var(--gold)); }
+  .bg-espresso { background-color: hsl(var(--espresso)); }
+  .text-espresso { color: hsl(var(--espresso)); }
+  .bg-gradient-gold { background: var(--gradient-gold); }
+  .bg-gradient-warm { background: var(--gradient-warm); }
+  .shadow-luxe { box-shadow: var(--shadow-luxe); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-gold { box-shadow: var(--shadow-gold); }
+  .text-balance { text-wrap: balance; }
+
+  .gold-divider {
+    background: linear-gradient(90deg, transparent, hsl(var(--gold)), transparent);
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 hsl(142 70% 45% / 0.5); }
+  50% { box-shadow: 0 0 0 14px hsl(142 70% 45% / 0); }
+}
+
+.animate-fade-up { animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-fade-in { animation: fade-in 1s ease both; }
+.animate-float { animation: float-soft 3s ease-in-out infinite; }
+.animate-pulse-gold { animation: pulse-gold 2.2s ease-out infinite; }
