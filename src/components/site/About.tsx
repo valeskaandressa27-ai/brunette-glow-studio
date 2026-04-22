@@ -1,19 +1,9 @@
-import portrait from "@/assets/cacau-iluminado.jpeg";
 import { Award, Sparkles, Heart } from "lucide-react";
 
 export const About = () => (
   <section id="sobre" className="relative bg-gradient-warm py-24 lg:py-36">
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
-      <div className="grid items-center gap-16 lg:grid-cols-2">
-        <div className="relative">
-          <img
-            src={portrait}
-            alt="Profissional especialista em morenas iluminadas"
-            className="relative h-[600px] w-full object-cover shadow-luxe"
-            loading="lazy"
-          />
-        </div>
-
+      <div className="mx-auto max-w-3xl">
         <div>
           <span className="text-[11px] uppercase tracking-[0.4em] text-gold-dark">
             Sobre o studio
