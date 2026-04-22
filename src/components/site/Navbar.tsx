@@ -11,7 +11,7 @@ export const Navbar = () => (
   <header className="absolute top-0 left-0 right-0 z-30">
     <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-12">
       <a href="#" className="font-display text-xl tracking-[0.25em] text-primary-foreground">
-        MORENAS<span className="text-gold"> · </span>ILUMINADAS
+        CACAU<span className="text-gold"> · </span>PAZ
       </a>
       <ul className="hidden md:flex items-center gap-10 text-xs uppercase tracking-[0.2em] text-primary-foreground/85">
         {links.map((l) => (
