@@ -165,4 +165,3 @@ All colors MUST be HSL.
 .animate-fade-in { animation: fade-in 1s ease both; }
 .animate-float { animation: float-soft 3s ease-in-out infinite; }
 .animate-pulse-gold { animation: pulse-gold 2.2s ease-out infinite; }
-}
