@@ -1,0 +1,40 @@
+import { Instagram, MessageCircle, MapPin } from "lucide-react";
+import { whatsappLink } from "@/lib/whatsapp";
+
+export const Footer = () => (
+  <footer className="bg-background border-t border-border py-14">
+    <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-3 lg:px-12">
+      <div>
+        <div className="font-display text-xl tracking-[0.25em] text-foreground">
+          MORENAS<span className="text-gold"> · </span>ILUMINADAS
+        </div>
+        <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
+          Studio especializado em coloração premium para cabelos castanhos.
+          Onde sua morena ganha vida.
+        </p>
+      </div>
+
+      <div className="space-y-3 text-sm text-muted-foreground">
+        <div className="text-[11px] uppercase tracking-[0.3em] text-gold-dark">Contato</div>
+        <a href={whatsappLink()} className="flex items-center gap-3 transition hover:text-gold">
+          <MessageCircle className="h-4 w-4" /> WhatsApp
+        </a>
+        <a href="https://instagram.com" className="flex items-center gap-3 transition hover:text-gold">
+          <Instagram className="h-4 w-4" /> @morenas.iluminadas
+        </a>
+        <div className="flex items-center gap-3">
+          <MapPin className="h-4 w-4" /> Atendimento com hora marcada
+        </div>
+      </div>
+
+      <div className="space-y-3 text-sm text-muted-foreground">
+        <div className="text-[11px] uppercase tracking-[0.3em] text-gold-dark">Horário</div>
+        <div>Terça a sábado · 9h às 19h</div>
+        <div>Domingos e segundas · fechado</div>
+      </div>
+    </div>
+    <div className="mx-auto mt-12 max-w-7xl border-t border-border px-6 pt-6 text-center text-[11px] uppercase tracking-[0.3em] text-muted-foreground lg:px-12">
+      © {new Date().getFullYear()} Morenas Iluminadas · Todos os direitos reservados
+    </div>
+  </footer>
+);
