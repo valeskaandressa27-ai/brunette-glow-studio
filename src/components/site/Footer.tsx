@@ -6,7 +6,7 @@ export const Footer = () => (
     <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-3 lg:px-12">
       <div>
         <div className="font-display text-xl tracking-[0.25em] text-foreground">
-          MORENAS<span className="text-gold"> · </span>ILUMINADAS
+          CACAU<span className="text-gold"> · </span>PAZ
         </div>
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
           Studio especializado em coloração premium para cabelos castanhos.
@@ -20,7 +20,7 @@ export const Footer = () => (
           <MessageCircle className="h-4 w-4" /> WhatsApp
         </a>
         <a href="https://instagram.com" className="flex items-center gap-3 transition hover:text-gold">
-          <Instagram className="h-4 w-4" /> @morenas.iluminadas
+          <Instagram className="h-4 w-4" /> @cacaupaz
         </a>
         <div className="flex items-center gap-3">
           <MapPin className="h-4 w-4" /> Atendimento com hora marcada
@@ -34,7 +34,7 @@ export const Footer = () => (
       </div>
     </div>
     <div className="mx-auto mt-12 max-w-7xl border-t border-border px-6 pt-6 text-center text-[11px] uppercase tracking-[0.3em] text-muted-foreground lg:px-12">
-      © {new Date().getFullYear()} Morenas Iluminadas · Todos os direitos reservados
+      © {new Date().getFullYear()} Cacau Paz · Todos os direitos reservados
     </div>
   </footer>
 );
