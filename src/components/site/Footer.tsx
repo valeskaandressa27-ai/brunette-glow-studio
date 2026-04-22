@@ -1,5 +1,6 @@
-import { Instagram, MessageCircle, MapPin } from "lucide-react";
+import { Instagram, MessageCircle, MapPin, Facebook } from "lucide-react";
 import { whatsappLink } from "@/lib/whatsapp";
+import { INSTAGRAM_URL, FACEBOOK_URL, INSTAGRAM_HANDLE } from "@/lib/social";
 
 export const Footer = () => (
   <footer className="bg-background border-t border-border py-14">
@@ -16,11 +17,14 @@ export const Footer = () => (
 
       <div className="space-y-3 text-sm text-muted-foreground">
         <div className="text-[11px] uppercase tracking-[0.3em] text-gold-dark">Contato</div>
-        <a href={whatsappLink()} className="flex items-center gap-3 transition hover:text-gold">
+        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">
           <MessageCircle className="h-4 w-4" /> WhatsApp
         </a>
-        <a href="https://instagram.com" className="flex items-center gap-3 transition hover:text-gold">
-          <Instagram className="h-4 w-4" /> @cacaupaz
+        <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">
+          <Instagram className="h-4 w-4" /> Instagram {INSTAGRAM_HANDLE}
+        </a>
+        <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">
+          <Facebook className="h-4 w-4" /> Facebook
         </a>
         <div className="flex items-center gap-3">
           <MapPin className="h-4 w-4" /> Atendimento com hora marcada
