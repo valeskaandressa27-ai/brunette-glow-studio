@@ -26,9 +26,14 @@ export const Footer = () => (
         <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">
           <Facebook className="h-4 w-4" /> Facebook
         </a>
-        <div className="flex items-center gap-3">
-          <MapPin className="h-4 w-4" /> Atendimento com hora marcada
-        </div>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Lago+Sul+Brasília+DF"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-3 transition hover:text-gold"
+        >
+          <MapPin className="h-4 w-4" /> Lago Sul · Brasília · DF
+        </a>
       </div>
 
       <div className="space-y-3 text-sm text-muted-foreground">
