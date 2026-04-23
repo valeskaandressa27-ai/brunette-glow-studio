@@ -22,9 +22,9 @@ export const Courses = () => (
   <section id="cursos" className="bg-espresso py-24 text-primary-foreground lg:py-36">
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
       <div className="max-w-3xl">
-        <span className="text-[11px] uppercase tracking-[0.4em] text-gold">Cursos</span>
+        <span className="text-[11px] uppercase tracking-[0.4em] text-gold">Para profissionais</span>
         <h2 className="mt-4 font-display text-4xl sm:text-5xl text-balance">
-          Formação para coloristas que querem vender com método.
+          Cursos para dominar a técnica e vender com método.
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/70">
           Cursos criados para transformar técnica em posicionamento, resultado e autoridade no atendimento de morenas iluminadas.

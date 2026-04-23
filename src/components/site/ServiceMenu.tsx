@@ -1,12 +1,15 @@
 import { Scissors, Palette, Wind, Droplets, Sparkles } from "lucide-react";
 import { whatsappLink } from "@/lib/whatsapp";
 
+const serviceMessage = (service: string) =>
+  `Oi! Vim pelo site 😊 Tenho interesse em ${service} e gostaria de mais informações e horários.`;
+
 const categories = [
-  { icon: Scissors, title: "Cortes e Combos", items: ["Corte: R$ 280", "Corte + hidratação + escova: R$ 330", "Corte + hidratação + escova + babyliss: R$ 380", "Tratamento + corte + escova: R$ 599"], message: "Oi! Vim pelo site 😊 Tenho interesse em cortes e combos, especialmente no combo Corte + Hidratação + Escova. Pode me informar a disponibilidade?" },
-  { icon: Palette, title: "Pigmentação", items: ["Tradicional: a partir de R$ 350", "Glow: a partir de R$ 450"], message: "Oi! Vim pelo site 😊 Tenho interesse na Pigmentação Glow. Pode me explicar como funciona e valores?" },
-  { icon: Wind, title: "Escova e Assinaturas", items: ["Escova: a partir de R$ 80", "Escova + babyliss: a partir de R$ 160", "Assinatura escova: a partir de R$ 200", "Assinatura escova + babyliss: R$ 400"], message: "Oi! Vim pelo site 😊 Tenho interesse em escova, babyliss ou assinatura. Pode me passar valores e disponibilidade?" },
-  { icon: Droplets, title: "Hidratação", items: ["A partir de R$ 80", "Valor definido conforme comprimento, volume e necessidade do cabelo."], message: "Oi! Vim pelo site 😊 Tenho interesse em hidratação. Pode me informar disponibilidade e avaliação para meu cabelo?" },
-  { icon: Sparkles, title: "Tratamentos", items: ["Sessão: a partir de R$ 350", "Pacote: a partir de R$ 300 por sessão", "Indicação definida após diagnóstico capilar para escolher o protocolo ideal."], message: "Oi! Vim pelo site 😊 Tenho interesse em tratamentos capilares. Pode me explicar o diagnóstico e disponibilidade?" },
+  { icon: Scissors, title: "Cortes e Combos", items: ["Corte: R$ 280", "Corte + hidratação + escova: R$ 330", "Corte + hidratação + escova + babyliss: R$ 380", "Tratamento + corte + escova: R$ 599"].map((label) => ({ label, message: serviceMessage(label.split(":")[0]) })) },
+  { icon: Palette, title: "Pigmentação", items: [{ label: "Tradicional: a partir de R$ 350", message: serviceMessage("Pigmentação Tradicional") }, { label: "Glow: a partir de R$ 450", message: serviceMessage("Pigmentação Glow") }] },
+  { icon: Wind, title: "Escova e Assinaturas", items: ["Escova: a partir de R$ 80", "Escova + babyliss: a partir de R$ 160", "Assinatura escova: a partir de R$ 200", "Assinatura escova + babyliss: R$ 400"].map((label) => ({ label, message: serviceMessage(label.split(":")[0]) })) },
+  { icon: Droplets, title: "Hidratação", items: [{ label: "A partir de R$ 80", message: serviceMessage("Hidratação") }, { label: "Valor definido conforme comprimento, volume e necessidade do cabelo.", message: serviceMessage("Hidratação com diagnóstico personalizado") }] },
+  { icon: Sparkles, title: "Tratamentos", items: [{ label: "Sessão: a partir de R$ 350", message: serviceMessage("Sessão de tratamento capilar") }, { label: "Pacote: a partir de R$ 300 por sessão", message: serviceMessage("Pacote de tratamento capilar") }, { label: "Indicação definida após diagnóstico capilar para escolher o protocolo ideal.", message: serviceMessage("Diagnóstico capilar") }] },
 ];
 
 export const ServiceMenu = () => (
@@ -28,10 +31,16 @@ export const ServiceMenu = () => (
               <Icon className="h-7 w-7 text-gold" strokeWidth={1.3} />
               <h3 className="mt-6 font-display text-2xl text-foreground">{category.title}</h3>
               <ul className="mt-5 space-y-3 text-sm leading-relaxed text-muted-foreground">
-                {category.items.map((item) => <li key={item}>{item}</li>)}
+                {category.items.map((item) => (
+                  <li key={item.label}>
+                    <a href={whatsappLink(item.message)} target="_blank" rel="noopener noreferrer" className="transition hover:text-gold">
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
               </ul>
-              <a href={whatsappLink(category.message)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold">
-                Quero esse serviço <span className="text-gold">→</span>
+              <a href={whatsappLink(`Oi! Vim pelo site 😊 Tenho interesse em ${category.title} e gostaria de mais informações e horários.`)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold">
+                Agendar agora <span className="text-gold">→</span>
               </a>
             </article>
           );

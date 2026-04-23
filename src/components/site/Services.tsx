@@ -48,16 +48,24 @@ export const Services = () => (
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
       <div className="mx-auto max-w-2xl text-center">
         <span className="text-[11px] uppercase tracking-[0.4em] text-gold-dark">
-          Método de iluminação
+          Para clientes
         </span>
         <h2 className="mt-4 font-display text-4xl text-foreground sm:text-5xl">
-          <em className="text-gold not-italic">Cacau Essence</em>
+          Método <em className="text-gold not-italic">Cacau Essence</em>
         </h2>
         <div className="gold-divider mx-auto mt-6 h-px w-24" />
         <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-          Um método especializado de iluminação para morenas, criado a partir de diagnóstico,
-          técnica e estratégia de manutenção. Investimento a partir de R$ 1.500,00 ou 4x R$ 375,00.
+          Um método exclusivo de iluminação para morenas que une naturalidade, durabilidade
+          e baixa manutenção. Investimento a partir de R$ 1.500,00 ou 4x R$ 375,00.
         </p>
+      </div>
+
+      <div className="mx-auto mt-10 grid max-w-3xl gap-3 sm:grid-cols-3">
+        {["Naturalidade", "Durabilidade", "Baixa manutenção"].map((benefit) => (
+          <div key={benefit} className="border border-gold/20 bg-card px-5 py-4 text-center text-xs uppercase tracking-[0.25em] text-foreground shadow-soft">
+            {benefit}
+          </div>
+        ))}
       </div>
 
       <div className="mt-20 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
@@ -88,7 +96,7 @@ export const Services = () => (
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
               >
-                Quero esse resultado <span className="text-gold">→</span>
+                Agendar agora <span className="text-gold">→</span>
               </a>
             </div>
           </article>
@@ -101,7 +109,7 @@ export const Services = () => (
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 bg-gold px-8 py-4 text-xs uppercase tracking-[0.3em] text-espresso shadow-gold transition hover:bg-gold-light"
         >
-          Agendar avaliação <span>→</span>
+          Quero agendar <span>→</span>
         </a>
       </div>
     </div>

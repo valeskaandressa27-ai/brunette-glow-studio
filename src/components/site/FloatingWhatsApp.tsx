@@ -11,7 +11,7 @@ export const FloatingWhatsApp = () => (
   >
     <MessageCircle className="h-6 w-6" strokeWidth={2.2} />
     <span className="hidden sm:inline text-sm font-medium tracking-wide">
-      Agendar pelo WhatsApp
+      Falar no WhatsApp
     </span>
   </a>
 );
