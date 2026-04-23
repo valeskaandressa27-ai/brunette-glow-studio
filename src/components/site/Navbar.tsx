@@ -3,7 +3,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 const links = [
   { label: "Clientes", href: "#cacau-essence" },
   { label: "Profissionais", href: "#cursos" },
-  { label: "Menu", href: "#menu-servicos" },
+  { label: "Serviços", href: "#menu-servicos" },
   { label: "Sobre", href: "#sobre" },
 ];
 
