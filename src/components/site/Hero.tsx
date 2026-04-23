@@ -22,18 +22,18 @@ export const Hero = () => (
           Especialista em coloração e iluminação
         </span>
         <h1 className="mt-8 font-display text-5xl leading-[1.05] text-primary-foreground sm:text-6xl lg:text-7xl text-balance">
-          O brilho da sua{" "}
-          <em className="not-italic text-gold">morena iluminada</em>{" "}
-          começa aqui.
+          Especialista em{" "}
+          <em className="not-italic text-gold">Iluminação Natural</em>{" "}
+          e Duradoura
         </h1>
         <p className="mt-8 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
-          Iluminação com efeito natural, sofisticado e duradouro de 6 a 12 meses —
-          com baixa manutenção, diagnóstico preciso e acabamento premium.
+          Resultados que valorizam sua beleza com efeito natural e duração de até 1 ano,
+          sem alta manutenção.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
           <a
-            href={whatsappLink("Oi! Vim pelo site 😊 Quero agendar minha transformação e saber a disponibilidade.")}
+            href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse em agendar uma iluminação natural e duradoura e gostaria de mais informações.")}
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 text-sm uppercase tracking-[0.2em] text-espresso shadow-gold transition hover:bg-gold-light"
@@ -42,7 +42,7 @@ export const Hero = () => (
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse nos cursos. Pode me explicar como funciona o curso online e os presenciais?")}
+            href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse em Curso Cacau Iluminado e gostaria de mais informações. (vi que é 12x de R$22,75 ou R$220 à vista)")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 border border-primary-foreground/40 px-8 py-4 text-sm uppercase tracking-[0.2em] text-primary-foreground transition hover:border-gold hover:text-gold"
