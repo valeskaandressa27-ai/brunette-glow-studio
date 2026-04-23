@@ -1,9 +1,9 @@
 import { whatsappLink } from "@/lib/whatsapp";
 
 const links = [
-  { label: "Cacau Essence", href: "#cacau-essence" },
-  { label: "Cursos", href: "#cursos" },
-  { label: "Serviços", href: "#menu-servicos" },
+  { label: "Clientes", href: "#cacau-essence" },
+  { label: "Profissionais", href: "#cursos" },
+  { label: "Menu", href: "#menu-servicos" },
   { label: "Sobre", href: "#sobre" },
 ];
 
@@ -28,7 +28,7 @@ export const Navbar = () => (
         rel="noopener noreferrer"
         className="hidden md:inline-block border border-gold/70 px-5 py-2.5 text-[11px] uppercase tracking-[0.25em] text-primary-foreground transition hover:bg-gold hover:text-espresso"
       >
-        Agendar
+        Quero agendar
       </a>
     </nav>
   </header>

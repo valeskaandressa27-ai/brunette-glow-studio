@@ -27,8 +27,8 @@ export const Hero = () => (
           começa aqui.
         </h1>
         <p className="mt-8 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
-          Iluminados naturais, sofisticados e desenhados para realçar sua essência —
-          com método, diagnóstico e resultados duradouros de 6 meses a 1 ano.
+          Iluminação com efeito natural, sofisticado e duradouro de 6 a 12 meses —
+          com baixa manutenção, diagnóstico preciso e acabamento premium.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -38,17 +38,17 @@ export const Hero = () => (
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 text-sm uppercase tracking-[0.2em] text-espresso shadow-gold transition hover:bg-gold-light"
           >
-            Agendar minha transformação
+            Quero agendar
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href={whatsappLink("Oi! Vim pelo site 😊 Gostaria de falar pelo WhatsApp para saber mais informações.")}
+            href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse nos cursos. Pode me explicar como funciona o curso online e os presenciais?")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 border border-primary-foreground/40 px-8 py-4 text-sm uppercase tracking-[0.2em] text-primary-foreground transition hover:border-gold hover:text-gold"
           >
             <MessageCircle className="h-4 w-4" />
-            Falar no WhatsApp
+            Quero aprender a técnica
           </a>
         </div>
 
