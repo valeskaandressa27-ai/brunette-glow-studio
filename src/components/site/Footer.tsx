@@ -17,7 +17,7 @@ export const Footer = () => (
 
       <div className="space-y-3 text-sm text-muted-foreground">
         <div className="text-[11px] uppercase tracking-[0.3em] text-gold-dark">Contato</div>
-        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">
+        <a href={whatsappLink("Oi! Vim pelo site e gostaria de mais informações.")} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">
           <MessageCircle className="h-4 w-4" /> WhatsApp
         </a>
         <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition hover:text-gold">

@@ -19,7 +19,7 @@ export const Policies = () => (
           <p className="mt-6 text-base leading-relaxed text-muted-foreground">
             Para garantir exclusividade, preparo técnico e pontualidade, seguimos políticas claras desde o primeiro contato.
           </p>
-          <a href={whatsappLink("Oi Cacau! Quero agendar e entender as políticas de atendimento.")} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-3 border border-gold px-7 py-4 text-xs uppercase tracking-[0.25em] text-foreground transition hover:bg-gold hover:text-primary-foreground">
+          <a href={whatsappLink("Oi! Vim pelo site 😊 Quero agendar e entender as políticas de atendimento.")} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-3 border border-gold px-7 py-4 text-xs uppercase tracking-[0.25em] text-foreground transition hover:bg-gold hover:text-primary-foreground">
             Agendar com segurança <span>→</span>
           </a>
         </div>

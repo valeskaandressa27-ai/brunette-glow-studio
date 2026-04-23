@@ -27,7 +27,7 @@ export const FinalCTA = () => (
         experiência exclusiva. Garanta seu horário hoje.
       </p>
       <a
-        href={whatsappLink()}
+        href={whatsappLink("Oi! Vim pelo site 😊 Quero agendar agora pelo WhatsApp e saber a disponibilidade.")}
         target="_blank"
         rel="noopener noreferrer"
         className="mt-12 inline-flex items-center gap-3 bg-gold px-10 py-5 text-sm uppercase tracking-[0.25em] text-espresso shadow-gold transition hover:bg-gold-light"
