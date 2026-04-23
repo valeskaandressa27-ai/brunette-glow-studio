@@ -7,14 +7,14 @@ const courses = [
     title: "Curso Online",
     subtitle: "Técnica Cacau Iluminado",
     desc: "Aprenda a construir iluminados naturais, de baixa manutenção e com posicionamento premium para atender morenas com segurança e estratégia.",
-    message: "Oi Cacau! Quero saber mais sobre o Curso Online de Cacau Iluminado.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse nos cursos. Pode me explicar como funciona o curso online e os presenciais?",
   },
   {
     icon: Users,
     title: "Cursos Presenciais e VIP",
     subtitle: "Mentoria prática e direcionada",
     desc: "Treinamentos para profissionais que desejam dominar diagnóstico, execução, finalização e venda de serviços de iluminação premium.",
-    message: "Oi Cacau! Quero saber mais sobre os cursos presenciais e VIP.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse nos cursos. Pode me explicar como funciona o curso online e os presenciais?",
   },
 ];
 
