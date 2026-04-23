@@ -33,7 +33,7 @@ export const Hero = () => (
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
           <a
-            href={whatsappLink()}
+            href={whatsappLink("Oi! Vim pelo site 😊 Quero agendar minha transformação e saber a disponibilidade.")}
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 text-sm uppercase tracking-[0.2em] text-espresso shadow-gold transition hover:bg-gold-light"
@@ -42,7 +42,7 @@ export const Hero = () => (
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href={whatsappLink()}
+            href={whatsappLink("Oi! Vim pelo site 😊 Gostaria de falar pelo WhatsApp para saber mais informações.")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 border border-primary-foreground/40 px-8 py-4 text-sm uppercase tracking-[0.2em] text-primary-foreground transition hover:border-gold hover:text-gold"

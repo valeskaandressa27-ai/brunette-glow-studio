@@ -23,7 +23,7 @@ export const Navbar = () => (
         ))}
       </ul>
       <a
-        href={whatsappLink()}
+        href={whatsappLink("Oi! Vim pelo site 😊 Gostaria de agendar um horário e saber a disponibilidade.")}
         target="_blank"
         rel="noopener noreferrer"
         className="hidden md:inline-block border border-gold/70 px-5 py-2.5 text-[11px] uppercase tracking-[0.25em] text-primary-foreground transition hover:bg-gold hover:text-espresso"
