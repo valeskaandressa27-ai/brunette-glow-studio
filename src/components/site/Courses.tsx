@@ -4,18 +4,26 @@ import { whatsappLink } from "@/lib/whatsapp";
 const courseMessage =
   "Oi! Vim pelo site 😊 Tenho interesse em Curso Cacau Iluminado e gostaria de mais informações. (vi que é 12x de R$22,75 ou R$220 à vista)";
 
+const vipCourseMessage =
+  "Oi! Vim pelo site 😊 Tenho interesse em Curso presencial/VIP e gostaria de agendar pelo WhatsApp.";
+
 const courses = [
   {
     icon: Laptop,
     title: "Curso online",
     subtitle: "Técnica Cacau Iluminado",
     desc: "Aprenda a técnica que entrega iluminação natural, baixa manutenção e alto valor no atendimento.",
+    investment: "12x de R$22,75 ou R$220 à vista",
+    cta: "Quero garantir minha vaga",
+    message: courseMessage,
   },
   {
     icon: Users,
     title: "Curso presencial/VIP",
     subtitle: "Mentoria prática e direcionada",
     desc: "Técnica exclusiva ideal para profissionais que querem se destacar e aumentar o valor dos seus serviços.",
+    cta: "Agendar pelo WhatsApp",
+    message: vipCourseMessage,
   },
 ];
 
@@ -59,14 +67,16 @@ export const Courses = () => (
               <p className="mt-8 text-[10px] uppercase tracking-[0.3em] text-gold">{course.subtitle}</p>
               <h3 className="mt-3 font-display text-3xl">{course.title}</h3>
               <p className="mt-5 text-sm leading-relaxed text-primary-foreground/70">{course.desc}</p>
-              <p className="mt-5 font-display text-2xl text-gold">12x de R$22,75 ou R$220 à vista</p>
+              {course.investment && (
+                <p className="mt-5 font-display text-2xl text-gold">{course.investment}</p>
+              )}
               <a
-                href={whatsappLink(courseMessage)}
+                href={whatsappLink(course.message)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center gap-3 border border-gold px-6 py-3 text-xs uppercase tracking-[0.25em] text-primary-foreground transition hover:bg-gold hover:text-espresso"
               >
-                Quero garantir minha vaga <span>→</span>
+                {course.cta} <span>→</span>
               </a>
             </article>
           );
