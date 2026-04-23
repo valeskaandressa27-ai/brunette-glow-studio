@@ -11,30 +11,35 @@ const services = [
     img: iluminado,
     tagline: "Naturalidade e baixa manutenção",
     desc: "Iluminação feita sem descolorante, ideal para quem deseja brilho sutil, fios preservados e manutenção espaçada.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Iluminado e gostaria de saber mais detalhes e disponibilidade.",
   },
   {
     name: "Morena Alfajor",
     img: duo,
     tagline: "Tons quentes com mescla de técnicas",
     desc: "Método que combina nuances mel, douradas e quentes para um resultado iluminado, elegante e com profundidade.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Morena Alfajor. Pode me passar mais informações e horários?",
   },
   {
     name: "Morena Blend",
     img: alfajor,
     tagline: "Tons frios e harmonia",
     desc: "Iluminação sofisticada com equilíbrio entre contraste, profundidade e tons frios para morenas que buscam refinamento.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Morena Blend. Pode me passar mais informações e horários?",
   },
   {
     name: "Chocolate com Pimenta",
     img: hot,
     tagline: "Acobreados e ruivos",
     desc: "Assinatura para quem deseja personalidade, brilho intenso e tons acobreados marcantes, com manutenção mais frequente.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Chocolate com Pimenta. Pode me explicar manutenção, valores e horários?",
   },
   {
     name: "Beijinho",
     img: light,
     tagline: "Loiros naturais com mel e dourado",
     desc: "Loiros luminosos e naturais para bases adequadas, com mel, dourado e raiz preservada para crescimento elegante.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Beijinho. Pode me passar mais informações e disponibilidade?",
   },
 ];
 
@@ -78,7 +83,7 @@ export const Services = () => (
             <div className="p-6">
               <p className="text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
               <a
-                href={whatsappLink(`Oi! Quero saber mais sobre o ${s.name}.`)}
+                href={whatsappLink(s.message)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
@@ -91,7 +96,7 @@ export const Services = () => (
       </div>
       <div className="mt-16 text-center">
         <a
-          href={whatsappLink("Oi Cacau! Quero agendar uma avaliação para o método Cacau Essence.")}
+          href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse no método Cacau Essence e gostaria de agendar uma avaliação.")}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 bg-gold px-8 py-4 text-xs uppercase tracking-[0.3em] text-espresso shadow-gold transition hover:bg-gold-light"
