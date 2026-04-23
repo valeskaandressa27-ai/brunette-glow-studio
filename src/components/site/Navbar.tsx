@@ -1,10 +1,10 @@
 import { whatsappLink } from "@/lib/whatsapp";
 
 const links = [
-  { label: "Transformações", href: "#galeria" },
-  { label: "Serviços", href: "#servicos" },
+  { label: "Cacau Essence", href: "#cacau-essence" },
+  { label: "Cursos", href: "#cursos" },
+  { label: "Serviços", href: "#menu-servicos" },
   { label: "Sobre", href: "#sobre" },
-  { label: "FAQ", href: "#faq" },
 ];
 
 export const Navbar = () => (

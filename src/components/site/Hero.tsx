@@ -19,7 +19,7 @@ export const Hero = () => (
       <div className="max-w-2xl animate-fade-up">
         <span className="inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.4em] text-gold">
           <span className="h-px w-10 bg-gold" />
-          Coloração premium para morenas
+          Especialista em coloração e iluminação
         </span>
         <h1 className="mt-8 font-display text-5xl leading-[1.05] text-primary-foreground sm:text-6xl lg:text-7xl text-balance">
           O brilho da sua{" "}
@@ -28,8 +28,7 @@ export const Hero = () => (
         </h1>
         <p className="mt-8 max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
           Iluminados naturais, sofisticados e desenhados para realçar sua essência —
-          sem agredir os fios. Uma experiência exclusiva para mulheres que valorizam
-          beleza atemporal.
+          com método, diagnóstico e resultados duradouros de 6 meses a 1 ano.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -39,7 +38,7 @@ export const Hero = () => (
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 text-sm uppercase tracking-[0.2em] text-espresso shadow-gold transition hover:bg-gold-light"
           >
-            Quero transformar meu cabelo
+            Agendar minha transformação
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
@@ -56,8 +55,8 @@ export const Hero = () => (
         <div className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-primary-foreground/15 pt-8">
           {[
             { n: "+10", l: "Anos de experiência" },
-            { n: "1.2k", l: "Morenas transformadas" },
-            { n: "100%", l: "Resultado natural" },
+            { n: "6-12", l: "Meses de durabilidade" },
+            { n: "100%", l: "Diagnóstico personalizado" },
           ].map((s) => (
             <div key={s.l}>
               <div className="font-display text-3xl text-gold">{s.n}</div>
