@@ -7,28 +7,28 @@ const treatments = [
     icon: Droplets,
     tagline: "Reconstrução premium",
     desc: "Tratamento profundo da Truss que devolve massa e resistência aos fios após processos químicos. Brilho espelhado e toque sedoso.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse em Infusion Truss e gostaria de mais informações e horários.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse em Infusion Truss e gostaria de mais informações.",
   },
   {
     name: "CPR Senscience",
     icon: Sparkles,
     tagline: "Reparação intensiva",
     desc: "Terapia de choque para cabelos sensibilizados. Reestrutura a fibra capilar e restaura a maciez de dentro para fora.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse em CPR Senscience e gostaria de mais informações e horários.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse em CPR Senscience e gostaria de mais informações.",
   },
   {
     name: "Nourishing Davines",
     icon: Leaf,
     tagline: "Nutrição natural",
     desc: "Linha sustentável italiana que nutre profundamente fios secos. Ingredientes naturais para um cabelo macio, leve e perfumado.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse em Nourishing Davines e gostaria de mais informações e horários.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse em Nourishing Davines e gostaria de mais informações.",
   },
   {
     name: "Detox Brava",
     icon: Wind,
     tagline: "Limpeza profunda",
     desc: "Detox capilar que remove resíduos e prepara os fios para receber cor e tratamento. Couro cabeludo equilibrado e fios renovados.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse em Detox Brava e gostaria de mais informações e horários.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse em Detox Brava e gostaria de mais informações.",
   },
 ];
 

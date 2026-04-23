@@ -55,17 +55,29 @@ export const Services = () => (
         </h2>
         <div className="gold-divider mx-auto mt-6 h-px w-24" />
         <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-          Um método exclusivo de iluminação para morenas que une naturalidade, durabilidade
-          e baixa manutenção. Investimento a partir de R$ 1.500,00 ou 4x R$ 375,00.
+          Uma técnica exclusiva desenvolvida para entregar iluminação natural, harmonia nos tons
+          e resultados duradouros. Cada atendimento é personalizado, respeitando a estrutura do fio
+          e o objetivo de cada cliente.
         </p>
       </div>
 
       <div className="mx-auto mt-10 grid max-w-3xl gap-3 sm:grid-cols-3">
-        {["Naturalidade", "Durabilidade", "Baixa manutenção"].map((benefit) => (
+        {["Resultado natural", "Baixa manutenção", "Durabilidade de 6 a 12 meses"].map((benefit) => (
           <div key={benefit} className="border border-gold/20 bg-card px-5 py-4 text-center text-xs uppercase tracking-[0.25em] text-foreground shadow-soft">
-            {benefit}
+            ✔ {benefit}
           </div>
         ))}
+      </div>
+
+      <div className="mt-10 text-center">
+        <a
+          href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse em diagnóstico para o Método Cacau Essence e gostaria de mais informações.")}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-3 border border-gold px-8 py-4 text-xs uppercase tracking-[0.3em] text-foreground transition hover:bg-gold hover:text-primary-foreground"
+        >
+          Quero meu diagnóstico <span>→</span>
+        </a>
       </div>
 
       <div className="mt-20 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
@@ -109,7 +121,7 @@ export const Services = () => (
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 bg-gold px-8 py-4 text-xs uppercase tracking-[0.3em] text-espresso shadow-gold transition hover:bg-gold-light"
         >
-          Quero agendar <span>→</span>
+          Agendar agora <span>→</span>
         </a>
       </div>
     </div>
