@@ -2,7 +2,7 @@ import { Scissors, Palette, Wind, Droplets, Sparkles } from "lucide-react";
 import { whatsappLink } from "@/lib/whatsapp";
 
 const serviceMessage = (service: string) =>
-  `Oi! Vim pelo site 😊 Tenho interesse em ${service} e gostaria de mais informações e horários.`;
+  `Oi! Vim pelo site 😊 Tenho interesse em ${service} e gostaria de mais informações.`;
 
 const categories = [
   { icon: Scissors, title: "Cortes e Combos", items: ["Corte: R$ 280", "Corte + hidratação + escova: R$ 330", "Corte + hidratação + escova + babyliss: R$ 380", "Tratamento + corte + escova: R$ 599"].map((label) => ({ label, message: serviceMessage(label.split(":")[0]) })) },
@@ -39,8 +39,8 @@ export const ServiceMenu = () => (
                   </li>
                 ))}
               </ul>
-              <a href={whatsappLink(`Oi! Vim pelo site 😊 Tenho interesse em ${category.title} e gostaria de mais informações e horários.`)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold">
-                Agendar agora <span className="text-gold">→</span>
+              <a href={whatsappLink(serviceMessage(category.title))} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold">
+                Agendar pelo WhatsApp <span className="text-gold">→</span>
               </a>
             </article>
           );
