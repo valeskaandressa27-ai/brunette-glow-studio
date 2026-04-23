@@ -7,24 +7,28 @@ const treatments = [
     icon: Droplets,
     tagline: "Reconstrução premium",
     desc: "Tratamento profundo da Truss que devolve massa e resistência aos fios após processos químicos. Brilho espelhado e toque sedoso.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no tratamento Infusion Truss. Pode me explicar como funciona e disponibilidade?",
   },
   {
     name: "CPR Senscience",
     icon: Sparkles,
     tagline: "Reparação intensiva",
     desc: "Terapia de choque para cabelos sensibilizados. Reestrutura a fibra capilar e restaura a maciez de dentro para fora.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no tratamento CPR Senscience. Pode me passar mais informações e horários?",
   },
   {
     name: "Nourishing Davines",
     icon: Leaf,
     tagline: "Nutrição natural",
     desc: "Linha sustentável italiana que nutre profundamente fios secos. Ingredientes naturais para um cabelo macio, leve e perfumado.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no tratamento Nourishing Davines. Pode me explicar valores e disponibilidade?",
   },
   {
     name: "Detox Brava",
     icon: Wind,
     tagline: "Limpeza profunda",
     desc: "Detox capilar que remove resíduos e prepara os fios para receber cor e tratamento. Couro cabeludo equilibrado e fios renovados.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Detox Brava. Pode me passar mais informações e horários?",
   },
 ];
 
@@ -69,6 +73,14 @@ export const Treatments = () => (
                   <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
                     {t.desc}
                   </p>
+                  <a
+                    href={whatsappLink(t.message)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
+                  >
+                    Quero esse tratamento <span className="text-gold">→</span>
+                  </a>
                 </div>
               </div>
             </article>
@@ -78,7 +90,7 @@ export const Treatments = () => (
 
       <div className="mt-16 text-center">
         <a
-          href={whatsappLink("Oi Cacau! Quero saber mais sobre os tratamentos disponíveis.")}
+          href={whatsappLink("Oi! Vim pelo site 😊 Tenho interesse nos tratamentos capilares. Pode me explicar as opções e disponibilidade?")}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 border border-gold bg-transparent px-8 py-4 text-xs uppercase tracking-[0.3em] text-foreground transition hover:bg-gold hover:text-primary-foreground"
