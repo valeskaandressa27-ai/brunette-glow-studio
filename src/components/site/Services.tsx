@@ -9,49 +9,49 @@ const services = [
   {
     name: "Cacau Iluminado",
     img: iluminado,
-    tagline: "Iluminado sutil · ideal para iniciantes",
-    desc: "Técnica feita exclusivamente com coloração, perfeita para um brilho discreto. Mínima agressão, máxima saúde dos fios.",
+    tagline: "Naturalidade e baixa manutenção",
+    desc: "Iluminação feita sem descolorante, ideal para quem deseja brilho sutil, fios preservados e manutenção espaçada.",
   },
   {
-    name: "Cacau Duo",
+    name: "Morena Alfajor",
     img: duo,
-    tagline: "Para morenas que querem manter a essência",
-    desc: "Combinação harmoniosa de descolorante e coloração, sempre focada na saúde dos fios. Realça sua beleza natural sem perder identidade.",
+    tagline: "Tons quentes com mescla de técnicas",
+    desc: "Método que combina nuances mel, douradas e quentes para um resultado iluminado, elegante e com profundidade.",
   },
   {
-    name: "Cacau Alfajor",
+    name: "Morena Blend",
     img: alfajor,
-    tagline: "Pontas iluminadas em tons dourados",
-    desc: "Destaca pontas e contornos com nuances douradas. Cabelo iluminado, sofisticado e em perfeita harmonia entre mel e dourado.",
+    tagline: "Tons frios e harmonia",
+    desc: "Iluminação sofisticada com equilíbrio entre contraste, profundidade e tons frios para morenas que buscam refinamento.",
   },
   {
-    name: "Cacau Hot",
+    name: "Chocolate com Pimenta",
     img: hot,
-    tagline: "Acobreado com personalidade",
-    desc: "Para quem ama um cabelo que chama atenção. Tons acobreados intensos com manutenção exclusiva para preservar brilho e cor.",
+    tagline: "Acobreados e ruivos",
+    desc: "Assinatura para quem deseja personalidade, brilho intenso e tons acobreados marcantes, com manutenção mais frequente.",
   },
   {
-    name: "Cacau Light",
+    name: "Beijinho",
     img: light,
-    tagline: "Loiros dourados para bases 6 e 7",
-    desc: "Combinação elegante de tons dourados e loiros. Raiz natural preservada para crescimento uniforme e degradê impecável.",
+    tagline: "Loiros naturais com mel e dourado",
+    desc: "Loiros luminosos e naturais para bases adequadas, com mel, dourado e raiz preservada para crescimento elegante.",
   },
 ];
 
 export const Services = () => (
-  <section id="servicos" className="relative bg-background py-24 lg:py-36">
+  <section id="cacau-essence" className="relative bg-background py-24 lg:py-36">
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
       <div className="mx-auto max-w-2xl text-center">
         <span className="text-[11px] uppercase tracking-[0.4em] text-gold-dark">
-          Assinatura da casa
+          Método de iluminação
         </span>
         <h2 className="mt-4 font-display text-4xl text-foreground sm:text-5xl">
-          Coleção <em className="text-gold not-italic">Cacau</em>
+          <em className="text-gold not-italic">Cacau Essence</em>
         </h2>
         <div className="gold-divider mx-auto mt-6 h-px w-24" />
         <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-          Cinco assinaturas exclusivas, cada uma desenhada para um tipo de morena.
-          Resultado personalizado, fios saudáveis e brilho que dura.
+          Um método especializado de iluminação para morenas, criado a partir de diagnóstico,
+          técnica e estratégia de manutenção. Investimento a partir de R$ 1.500,00 ou 4x R$ 375,00.
         </p>
       </div>
 
@@ -88,6 +88,16 @@ export const Services = () => (
             </div>
           </article>
         ))}
+      </div>
+      <div className="mt-16 text-center">
+        <a
+          href={whatsappLink("Oi Cacau! Quero agendar uma avaliação para o método Cacau Essence.")}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-3 bg-gold px-8 py-4 text-xs uppercase tracking-[0.3em] text-espresso shadow-gold transition hover:bg-gold-light"
+        >
+          Agendar avaliação <span>→</span>
+        </a>
       </div>
     </div>
   </section>
