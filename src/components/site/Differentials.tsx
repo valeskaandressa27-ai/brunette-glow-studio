@@ -1,25 +1,30 @@
-import { Gem, UserCheck, Clock, Leaf } from "lucide-react";
+import { Gift, HeartHandshake, BadgePercent, CreditCard, Sparkles } from "lucide-react";
 
 const items = [
   {
-    icon: UserCheck,
-    title: "Atendimento personalizado",
-    desc: "Cada coloração é desenhada para sua base, tom de pele e estilo de vida. Nada de fórmulas prontas.",
+    icon: HeartHandshake,
+    title: "Indicação premiada",
+    desc: "Indicou 5 amigas que realizaram procedimento? Você recebe 50% OFF para viver uma nova experiência.",
   },
   {
-    icon: Gem,
-    title: "Resultado premium",
-    desc: "Iluminados naturais, sofisticados e duradouros — um padrão de qualidade reconhecido.",
+    icon: Sparkles,
+    title: "Cartão fidelidade",
+    desc: "No 11º procedimento, você ganha um serviço gratuito como reconhecimento pela sua recorrência.",
   },
   {
-    icon: Leaf,
-    title: "Fios saudáveis",
-    desc: "Protocolos exclusivos de proteção e tratamento durante e após a coloração.",
+    icon: BadgePercent,
+    title: "Mês de aniversário",
+    desc: "Clientes aniversariantes contam com condição especial para celebrar se cuidando.",
   },
   {
-    icon: Clock,
-    title: "Agenda exclusiva",
-    desc: "Atendemos poucas clientes por dia para garantir foco total e experiência sem pressa.",
+    icon: Gift,
+    title: "Gift cards",
+    desc: "Presenteie alguém com uma experiência Cacau Paz em formato elegante e personalizado.",
+  },
+  {
+    icon: CreditCard,
+    title: "Cashback premium",
+    desc: "Compras acima de R$ 3.000 geram cashback para novas experiências no studio.",
   },
 ];
 
@@ -28,15 +33,14 @@ export const Differentials = () => (
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
       <div className="mx-auto max-w-2xl text-center">
         <span className="text-[11px] uppercase tracking-[0.4em] text-gold">
-          Por que nos escolher
+          Experiência do cliente
         </span>
         <h2 className="mt-4 font-display text-4xl sm:text-5xl">
-          Uma experiência que vai{" "}
-          <em className="text-gold not-italic">muito além</em> do salão.
+          Benefícios para quem escolhe viver a beleza como ritual.
         </h2>
       </div>
 
-      <div className="mt-16 grid gap-px bg-primary-foreground/10 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-16 grid gap-px bg-primary-foreground/10 md:grid-cols-2 lg:grid-cols-5">
         {items.map((it) => (
           <div
             key={it.title}
