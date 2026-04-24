@@ -1,45 +1,35 @@
-import alfajor from "@/assets/cacau-alfajor.jpeg";
-import iluminado from "@/assets/cacau-iluminado.jpeg";
-import duo from "@/assets/cacau-duo.jpeg";
-import light from "@/assets/cacau-light.jpeg";
-import hot from "@/assets/cacau-hot.jpeg";
 import { whatsappLink } from "@/lib/whatsapp";
 
 const services = [
   {
     name: "Cacau Iluminado",
-    img: iluminado,
     tagline: "Naturalidade e baixa manutenção",
     desc: "Iluminação feita sem descolorante, ideal para quem deseja brilho sutil, fios preservados e manutenção espaçada.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Iluminado e gostaria de saber mais detalhes e disponibilidade.",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Cacau Iluminado e gostaria de saber mais detalhes e disponibilidade.",
   },
   {
     name: "Morena Alfajor",
-    img: duo,
     tagline: "Tons quentes com mescla de técnicas",
     desc: "Método que combina nuances mel, douradas e quentes para um resultado iluminado, elegante e com profundidade.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Morena Alfajor. Pode me passar mais informações e horários?",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Alfajor. Pode me passar mais informações e horários?",
   },
   {
     name: "Morena Blend",
-    img: alfajor,
     tagline: "Tons frios e harmonia",
     desc: "Iluminação sofisticada com equilíbrio entre contraste, profundidade e tons frios para morenas que buscam refinamento.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Morena Blend. Pode me passar mais informações e horários?",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Blend. Pode me passar mais informações e horários?",
   },
   {
     name: "Chocolate com Pimenta",
-    img: hot,
     tagline: "Acobreados e ruivos",
     desc: "Assinatura para quem deseja personalidade, brilho intenso e tons acobreados marcantes, com manutenção mais frequente.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Chocolate com Pimenta. Pode me explicar manutenção, valores e horários?",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Chocolate com Pimenta. Pode me explicar manutenção, valores e horários?",
   },
   {
     name: "Beijinho",
-    img: light,
     tagline: "Loiros naturais com mel e dourado",
     desc: "Loiros luminosos e naturais para bases adequadas, com mel, dourado e raiz preservada para crescimento elegante.",
-    message: "Oi! Vim pelo site 😊 Tenho interesse na técnica Beijinho. Pode me passar mais informações e disponibilidade?",
+    message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Beijinho. Pode me passar mais informações e disponibilidade?",
   },
 ];
 
@@ -84,33 +74,24 @@ export const Services = () => (
         {services.map((s, i) => (
           <article
             key={s.name}
-            className="group relative overflow-hidden bg-card shadow-soft transition hover:shadow-luxe"
+            className="group relative flex flex-col overflow-hidden border border-gold/15 bg-card p-8 shadow-soft transition hover:border-gold/40 hover:shadow-luxe"
             style={{ animationDelay: `${i * 80}ms` }}
           >
-            <div className="relative aspect-[4/5] overflow-hidden">
-              <img
-                src={s.img}
-                alt={`Resultado ${s.name}`}
-                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                loading="lazy"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/10 to-transparent" />
-              <div className="absolute bottom-0 left-0 right-0 p-6">
-                <h3 className="font-display text-2xl text-primary-foreground">{s.name}</h3>
-                <p className="mt-1 text-xs uppercase tracking-[0.2em] text-gold">{s.tagline}</p>
-              </div>
-            </div>
-            <div className="p-6">
-              <p className="text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
-              <a
-                href={whatsappLink(s.message)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
-              >
-                Agendar agora <span className="text-gold">→</span>
-              </a>
-            </div>
+            <span className="text-[11px] uppercase tracking-[0.35em] text-gold-dark">
+              Cacau Essence
+            </span>
+            <h3 className="mt-3 font-display text-2xl text-foreground">{s.name}</h3>
+            <p className="mt-2 text-xs uppercase tracking-[0.2em] text-gold">{s.tagline}</p>
+            <div className="gold-divider mt-5 h-px w-12" />
+            <p className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
+            <a
+              href={whatsappLink(s.message)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
+            >
+              Agendar pelo WhatsApp <span className="text-gold">→</span>
+            </a>
           </article>
         ))}
       </div>
