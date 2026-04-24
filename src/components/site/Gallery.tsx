@@ -2,7 +2,6 @@ import alfajor from "@/assets/cacau-alfajor.jpeg";
 import iluminado from "@/assets/cacau-iluminado.jpeg";
 import duo from "@/assets/cacau-duo.jpeg";
 import light from "@/assets/cacau-light.jpeg";
-import hot from "@/assets/cacau-hot.jpeg";
 import hero from "@/assets/hero-brunette.jpeg";
 
 const items = [
@@ -10,7 +9,6 @@ const items = [
   { img: iluminado, label: "Iluminado sutil" },
   { img: duo, label: "Morena viva" },
   { img: alfajor, label: "Tons alfajor" },
-  { img: hot, label: "Acobreado", span: "row-span-2" },
   { img: light, label: "Loiro elegante" },
 ];
 
