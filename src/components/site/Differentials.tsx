@@ -19,7 +19,7 @@ const items = [
   {
     icon: Gift,
     title: "Gift cards",
-    desc: "Presenteie alguém com uma experiência Cacau Paz em formato elegante e personalizado.",
+    desc: "Presenteie alguém com uma experiência Cacau Essence em formato elegante e personalizado.",
   },
   {
     icon: CreditCard,
