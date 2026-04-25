@@ -4,7 +4,6 @@ import hero from "@/assets/hero-brunette.jpeg";
 
 const items = [
   { img: hero, label: "Brilho intenso", span: "row-span-2" },
-  { img: alfajor, label: "Tons alfajor" },
   { img: light, label: "Loiro elegante" },
 ];
 
