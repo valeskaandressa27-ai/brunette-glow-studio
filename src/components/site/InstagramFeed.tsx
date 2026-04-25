@@ -1,4 +1,4 @@
-import feedImage from "@/assets/feed-original.jpeg";
+import feedVideo from "@/assets/feed-video.mp4";
 import { Instagram } from "lucide-react";
 import { INSTAGRAM_URL, INSTAGRAM_HANDLE } from "@/lib/social";
 
@@ -32,11 +32,13 @@ export const InstagramFeed = () => (
           rel="noopener noreferrer"
           className="group relative w-full max-w-5xl overflow-hidden"
         >
-          <img
-            src={feedImage}
-            alt="Acompanhe nosso dia a dia"
+          <video
+            src={feedVideo}
             className="h-auto w-full object-contain transition-transform duration-700 group-hover:scale-[1.02]"
-            loading="lazy"
+            autoPlay
+            muted
+            loop
+            playsInline
           />
         </a>
       </div>
