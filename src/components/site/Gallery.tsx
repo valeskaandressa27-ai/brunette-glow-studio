@@ -1,9 +1,5 @@
 import hero from "@/assets/hero-brunette.jpeg";
 
-const items = [
-  { img: hero, label: "Brilho intenso", span: "row-span-2" },
-];
-
 export const Gallery = () => (
   <section id="galeria" className="bg-secondary/40 py-24 lg:py-36">
     <div className="mx-auto max-w-7xl px-6 lg:px-12">
@@ -22,24 +18,19 @@ export const Gallery = () => (
         </p>
       </div>
 
-      <div className="mt-16 grid auto-rows-[220px] grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
-        {items.map((it, i) => (
-          <figure
-            key={i}
-            className={`group relative overflow-hidden ${it.span ?? ""}`}
-          >
-            <img
-              src={it.img}
-              alt={it.label}
-              className="h-full w-full object-cover transition-transform duration-[1200ms] group-hover:scale-110"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-espresso/80 via-transparent to-transparent opacity-90" />
-            <figcaption className="absolute bottom-4 left-4 text-[10px] uppercase tracking-[0.3em] text-primary-foreground">
-              <span className="text-gold">·</span> {it.label}
-            </figcaption>
-          </figure>
-        ))}
+      <div className="mt-16 flex justify-center">
+        <figure className="group relative w-full max-w-3xl overflow-hidden">
+          <img
+            src={hero}
+            alt="Brilho intenso"
+            className="mx-auto h-auto w-full object-contain transition-transform duration-[1200ms] group-hover:scale-105"
+            loading="lazy"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-transparent" />
+          <figcaption className="absolute bottom-4 left-4 text-[10px] uppercase tracking-[0.3em] text-primary-foreground">
+            <span className="text-gold">·</span> Brilho intenso
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
