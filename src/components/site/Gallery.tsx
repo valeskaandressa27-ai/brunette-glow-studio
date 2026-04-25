@@ -1,10 +1,7 @@
-import alfajor from "@/assets/cacau-alfajor.jpeg";
-import light from "@/assets/cacau-light.jpeg";
 import hero from "@/assets/hero-brunette.jpeg";
 
 const items = [
   { img: hero, label: "Brilho intenso", span: "row-span-2" },
-  { img: light, label: "Loiro elegante" },
 ];
 
 export const Gallery = () => (
