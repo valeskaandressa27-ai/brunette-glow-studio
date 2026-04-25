@@ -43,7 +43,7 @@ export const Footer = () => (
       </div>
     </div>
     <div className="mx-auto mt-12 max-w-7xl border-t border-border px-6 pt-6 text-center text-[11px] uppercase tracking-[0.3em] text-muted-foreground lg:px-12">
-      © {new Date().getFullYear()} Cacau Paz · Todos os direitos reservados
+      © {new Date().getFullYear()} Cacau Essence · Todos os direitos reservados
     </div>
   </footer>
 );
