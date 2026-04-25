@@ -1,4 +1,3 @@
-import alfajor from "@/assets/cacau-alfajor.jpeg";
 import hero from "@/assets/hero-brunette.jpeg";
 
 const items = [
