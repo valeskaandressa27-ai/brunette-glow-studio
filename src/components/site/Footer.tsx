@@ -7,7 +7,7 @@ export const Footer = () => (
     <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-3 lg:px-12">
       <div>
         <div className="font-display text-xl tracking-[0.25em] text-foreground">
-          CACAU<span className="text-gold"> · </span>PAZ
+          CACAU<span className="text-gold"> · </span>ESSENCE
         </div>
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
           Studio especializado em coloração premium para cabelos castanhos.
