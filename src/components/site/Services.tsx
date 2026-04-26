@@ -1,13 +1,5 @@
 import { whatsappLink } from "@/lib/whatsapp";
-import cacauIluminado from "@/assets/cacau-iluminado.jpeg";
-import cacauIluminado2 from "@/assets/cacau-iluminado-2.jpeg";
-import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
-import morenaAlfajor2 from "@/assets/morena-alfajor-2.jpeg";
-import morenaBlend from "@/assets/morena-blend.jpeg";
-import morenaBlend2 from "@/assets/morena-blend-2.jpeg";
-import morenaBlend3 from "@/assets/morena-blend-3.jpeg";
 import beijinho from "@/assets/beijinho.jpeg";
-import chocolatePimenta from "@/assets/chocolate-pimenta.jpeg";
 
 const services = [
   {
@@ -15,45 +7,24 @@ const services = [
     tagline: "Naturalidade e baixa manutenção",
     desc: "Busca um visual naturalmente sofisticado com o mínimo de agressão aos fios? Nosso Cacau Iluminado é perfeito para você. Criamos uma iluminação sutil e elegante, desenhada para crescer harmoniosamente, garantindo baixa manutenção e beleza por mais tempo — pode crescer livremente por até 1 ano sem necessidade de retoque.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Cacau Iluminado e gostaria de saber mais detalhes e disponibilidade.",
-    image: cacauIluminado,
-    gallery: [cacauIluminado2],
-    caption:
-      "Cacau Iluminado: A técnica sem descolorante que proporciona naturalidade, brilho intenso e sofisticação com mínima agressão aos fios e baixíssima manutenção.",
-    galleryCaption:
-      "Cacau Iluminado: A técnica ideal para quem busca naturalidade e sofisticação. Uma iluminação sutil que proporciona baixa manutenção, podendo crescer até 1 ano sem necessidade de retoque.",
   },
   {
     name: "Morena Alfajor",
     tagline: "Tons quentes com mescla de técnicas",
     desc: "Para quem ama tons quentes e profundidade. Nossa técnica exclusiva combina descoloração suave e coloração para criar iluminação nos lugares certos, realçando o movimento natural dos fios com sofisticação.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Alfajor. Pode me passar mais informações e horários?",
-    image: morenaAlfajor,
-    gallery: [morenaAlfajor2],
-    caption:
-      "O equilíbrio perfeito entre o quente e o natural. Ondas definidas com brilho acetinado e os 'pontos de luz' que realçam o rosto.",
-    galleryCaption:
-      "Morena Alfajor: A harmonia perfeita entre tons quentes e pontos de luz estratégicos, proporcionando um contraste sofisticado e um brilho intenso para cabelos castanhos.",
   },
   {
     name: "Morena Blend",
     tagline: "Sofisticação em tons frios",
     desc: "A técnica ideal para quem deseja iluminar o visual com discrição e elegância. O Morena Blend utiliza uma dosagem precisa de iluminação para criar um degradê suave que valoriza o rosto sem perder a naturalidade da base escura.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Blend. Pode me passar mais informações e horários?",
-    image: morenaBlend,
-    gallery: [morenaBlend2, morenaBlend3],
-    caption:
-      "Morena Blend: A harmonia perfeita entre tons frios e a profundidade do castanho. Uma técnica que proporciona iluminação na dose certa para um resultado sofisticado e equilibrado.",
-    galleryCaption:
-      "Morena Blend: O equilíbrio perfeito para quem busca iluminação em tons frios. Esta técnica proporciona uma mescla impecável entre a cor natural e os pontos de luz, garantindo um visual de extrema harmonia e sofisticação.",
   },
   {
     name: "Chocolate com Pimenta",
     tagline: "Acobreados e ruivos",
     desc: "Descubra o equilíbrio perfeito entre a profundidade do chocolate e o calor vibrante da pimenta. Este tratamento exclusivo de coloração e nutrição foi desenvolvido para criar um efeito de morena iluminada sofisticado, utilizando tons marrons ricos com reflexos acobreados que trazem luz e movimento aos fios. Além de realçar a cor, o procedimento sela as cutículas, proporcionando um brilho espelhado e uma textura sedosa inigualável.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Chocolate com Pimenta. Pode me explicar manutenção, valores e horários?",
-    image: chocolatePimenta,
-    caption:
-      "Chocolate com Pimenta: profundidade do marrom rico com reflexos acobreados vibrantes — brilho espelhado, movimento e cutículas seladas.",
   },
   {
     name: "Beijinho",
