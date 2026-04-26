@@ -1,8 +1,7 @@
 import { Laptop, Users } from "lucide-react";
 import { whatsappLink } from "@/lib/whatsapp";
 
-const courseMessage =
-  "Oi! Vim pelo site 😊 Tenho interesse em Curso Cacau Iluminado e gostaria de mais informações. (vi que é 12x de R$22,75 ou R$220 à vista)";
+const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/btaihDh";
 
 const vipCourseMessage =
   "Oi! Vim pelo site 😊 Tenho interesse em Curso presencial/VIP e gostaria de agendar pelo WhatsApp.";
@@ -15,7 +14,7 @@ const courses = [
     desc: "Aprenda a técnica que entrega iluminação natural, baixa manutenção e alto valor no atendimento.",
     investment: "12x de R$22,75 ou R$220 à vista",
     cta: "Quero garantir minha vaga",
-    message: courseMessage,
+    href: KIWIFY_CHECKOUT_URL,
   },
   {
     icon: Users,
@@ -23,7 +22,7 @@ const courses = [
     subtitle: "Mentoria prática e direcionada",
     desc: "Técnica exclusiva ideal para profissionais que querem se destacar e aumentar o valor dos seus serviços.",
     cta: "Agendar pelo WhatsApp",
-    message: vipCourseMessage,
+    href: whatsappLink(vipCourseMessage),
   },
 ];
 
@@ -71,7 +70,7 @@ export const Courses = () => (
                 <p className="mt-5 font-display text-2xl text-gold">{course.investment}</p>
               )}
               <a
-                href={whatsappLink(course.message)}
+                href={course.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center gap-3 border border-gold px-6 py-3 text-xs uppercase tracking-[0.25em] text-primary-foreground transition hover:bg-gold hover:text-espresso"
