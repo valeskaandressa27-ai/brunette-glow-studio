@@ -3,6 +3,7 @@ import cacauIluminado from "@/assets/cacau-iluminado.jpeg";
 import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
 import morenaAlfajor2 from "@/assets/morena-alfajor-2.jpeg";
 import morenaBlend from "@/assets/morena-blend.jpeg";
+import morenaBlend2 from "@/assets/morena-blend-2.jpeg";
 import beijinho from "@/assets/beijinho.jpeg";
 
 const services = [
@@ -30,11 +31,14 @@ const services = [
   {
     name: "Morena Blend",
     tagline: "Tons frios e harmonia",
-    desc: "Para quem se identifica com tons frios e busca uma iluminação em extrema harmonia com a base escura. Nossa técnica exclusiva 'Morena Blend' cria mechas em tons neutros que se fundem perfeitamente, proporcionando brilho e sofisticação sem perder a naturalidade.",
+    desc: "Se você se identifica com os tons frios e quer uma iluminação em extrema harmonia, essa técnica foi feita para você. Utilizamos mechas estratégicas em tons de mel e dourado frio para criar contraste e movimento, sem perder a sofisticação da base escura.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Blend. Pode me passar mais informações e horários?",
     image: morenaBlend,
+    gallery: [morenaBlend2],
     caption:
       "Morena Blend: A harmonia perfeita entre tons frios e a profundidade do castanho. Uma técnica que proporciona iluminação na dose certa para um resultado sofisticado e equilibrado.",
+    galleryCaption:
+      "Morena Blend: Iluminação sofisticada com tons frios e mechas sutis, criando uma harmonia perfeita que valoriza a profundidade do cabelo escuro com extrema elegância.",
   },
   {
     name: "Chocolate com Pimenta",
