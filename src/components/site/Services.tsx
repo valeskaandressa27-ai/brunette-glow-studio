@@ -113,6 +113,31 @@ export const Services = () => (
               <p className="mt-2 text-xs uppercase tracking-[0.2em] text-gold">{s.tagline}</p>
               <div className="gold-divider mt-5 h-px w-12" />
               <p className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
+              {s.gallery && s.gallery.length > 0 && (
+                <div className="mt-8 border-t border-gold/15 pt-6">
+                  <span className="text-[11px] uppercase tracking-[0.35em] text-gold-dark">
+                    Galeria de resultados
+                  </span>
+                  <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                    {s.gallery.map((src, idx) => (
+                      <figure key={idx} className="group/gallery relative overflow-hidden border border-gold/20">
+                        <img
+                          src={src}
+                          alt={`${s.name} — resultado ${idx + 1} com iluminação Cacau Essence`}
+                          loading="lazy"
+                          className="h-72 w-full object-cover transition-transform duration-[1200ms] group-hover/gallery:scale-105"
+                        />
+                        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/60 via-espresso/0 to-transparent" />
+                      </figure>
+                    ))}
+                  </div>
+                  {s.galleryCaption && (
+                    <p className="mt-4 text-[12px] italic leading-relaxed text-muted-foreground">
+                      “{s.galleryCaption}”
+                    </p>
+                  )}
+                </div>
+              )}
               <a
                 href={whatsappLink(s.message)}
                 target="_blank"
