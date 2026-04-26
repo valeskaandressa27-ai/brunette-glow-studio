@@ -8,11 +8,11 @@ export const Hero = () => (
       <img
         src={heroImg}
         alt="Morena com iluminado natural e brilhoso"
-        className="h-full w-full object-cover object-center opacity-90"
+        className="h-full w-full object-cover object-center opacity-80"
         loading="eager"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-espresso/90 via-espresso/55 to-espresso/20" />
-      <div className="absolute inset-0 bg-gradient-to-t from-espresso/90 via-transparent to-espresso/40" />
+      <div className="absolute inset-0 bg-gradient-to-r from-espresso/95 via-espresso/70 to-espresso/35" />
+      <div className="absolute inset-0 bg-gradient-to-t from-espresso/95 via-espresso/30 to-espresso/50" />
     </div>
 
     <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col justify-center px-6 pt-32 pb-20 lg:px-12">
