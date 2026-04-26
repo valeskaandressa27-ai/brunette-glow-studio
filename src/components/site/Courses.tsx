@@ -12,7 +12,7 @@ const courses = [
     title: "Curso online",
     subtitle: "Técnica Cacau Iluminado",
     desc: "Aprenda a técnica que entrega iluminação natural, baixa manutenção e alto valor no atendimento.",
-    investment: "12x de R$ 22,75 ou R$ 220,00 à vista",
+    investment: "",
     cta: "Quero garantir minha vaga",
     href: KIWIFY_CHECKOUT_URL,
   },
@@ -69,15 +69,9 @@ export const Courses = () => (
               <p className="mt-8 text-[10px] uppercase tracking-[0.3em] text-gold">{course.subtitle}</p>
               <h3 className="mt-3 font-display text-3xl">{course.title}</h3>
               <p className="mt-5 text-sm leading-relaxed text-primary-foreground/70">{course.desc}</p>
-              {course.investment && (
+              {course.title === "Curso online" && (
                 <div className="mt-6 border border-gold/30 bg-primary-foreground/[0.04] p-5">
-                  <p className="text-[10px] uppercase tracking-[0.3em] text-gold">Invista na sua carreira</p>
-                  <p className="mt-3 text-xs leading-relaxed text-primary-foreground/60">
-                    O valor estimado de tudo que você vai ter acesso é de{" "}
-                    <span className="line-through">R$ 550,90</span>.
-                  </p>
-                  <p className="mt-3 font-display text-2xl text-gold">{course.investment}</p>
-                  <p className="mt-4 text-[10px] uppercase tracking-[0.3em] text-gold">7 dias de garantia</p>
+                  <p className="text-[10px] uppercase tracking-[0.3em] text-gold">7 dias de garantia</p>
                   <p className="mt-3 text-[11px] leading-relaxed text-primary-foreground/70">
                     Está inseguro(a)? Entre hoje para o curso e experimente! Se não gostar,
                     devolvemos 100% do seu dinheiro dentro do prazo de 7 dias.
