@@ -44,7 +44,6 @@ const services: Service[] = [
     image: morenaBlend,
     caption:
       "Morena Blend: mescla impecável entre castanho profundo e pontos de luz suaves, com ondas movimentadas e brilho acetinado.",
-    quoteOnRequest: true,
   },
   {
     name: "Chocolate com Pimenta",
