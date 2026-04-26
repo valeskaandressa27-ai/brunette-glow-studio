@@ -2,6 +2,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 import beijinho from "@/assets/beijinho.jpeg";
 import cacauIluminado from "@/assets/cacau-iluminado.jpeg";
 import morenaBlend from "@/assets/morena-blend.jpeg";
+import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
 
 type Service = {
   name: string;
@@ -29,6 +30,9 @@ const services: Service[] = [
     tagline: "Tons quentes com mescla de técnicas",
     desc: "Para quem ama tons quentes e profundidade. Nossa técnica exclusiva combina descoloração suave e coloração para criar iluminação nos lugares certos, realçando o movimento natural dos fios com sofisticação.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Alfajor. Pode me passar mais informações e horários?",
+    image: morenaAlfajor,
+    caption:
+      "Morena Alfajor: tons quentes de caramelo e mel sobre base castanha, com ondas marcadas e brilho intenso que realça o movimento.",
   },
   {
     name: "Morena Blend",
