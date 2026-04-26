@@ -1,6 +1,7 @@
 import { whatsappLink } from "@/lib/whatsapp";
 import beijinho from "@/assets/beijinho.jpeg";
 import cacauIluminado from "@/assets/cacau-iluminado.jpeg";
+import morenaBlend from "@/assets/morena-blend.jpeg";
 
 type Service = {
   name: string;
@@ -34,6 +35,9 @@ const services: Service[] = [
     tagline: "Sofisticação em tons frios",
     desc: "A técnica ideal para quem deseja iluminar o visual com discrição e elegância. O Morena Blend utiliza uma dosagem precisa de iluminação para criar um degradê suave que valoriza o rosto sem perder a naturalidade da base escura.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Blend. Pode me passar mais informações e horários?",
+    image: morenaBlend,
+    caption:
+      "Morena Blend: mescla impecável entre castanho profundo e pontos de luz suaves, com ondas movimentadas e brilho acetinado.",
   },
   {
     name: "Chocolate com Pimenta",
