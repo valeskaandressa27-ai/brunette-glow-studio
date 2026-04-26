@@ -12,7 +12,7 @@ const courses = [
     title: "Curso online",
     subtitle: "Técnica Cacau Iluminado",
     desc: "Aprenda a técnica que entrega iluminação natural, baixa manutenção e alto valor no atendimento.",
-    investment: "R$ 220,00 à vista ou 12x de R$ 22,75",
+    investment: "12x de R$ 22,75 ou R$ 220,00 à vista",
     cta: "Quero garantir minha vaga",
     href: KIWIFY_CHECKOUT_URL,
   },
