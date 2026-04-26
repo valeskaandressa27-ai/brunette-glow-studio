@@ -1,4 +1,5 @@
 import { whatsappLink } from "@/lib/whatsapp";
+import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
 
 const services = [
   {
@@ -12,6 +13,9 @@ const services = [
     tagline: "Tons quentes com mescla de técnicas",
     desc: "Método que combina nuances mel, douradas e quentes para um resultado iluminado, elegante e com profundidade.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Alfajor. Pode me passar mais informações e horários?",
+    image: morenaAlfajor,
+    caption:
+      "O equilíbrio perfeito entre o quente e o natural. Ondas definidas com brilho acetinado e os 'pontos de luz' que realçam o rosto.",
   },
   {
     name: "Morena Blend",
@@ -74,24 +78,42 @@ export const Services = () => (
         {services.map((s, i) => (
           <article
             key={s.name}
-            className="group relative flex flex-col overflow-hidden border border-gold/15 bg-card p-8 shadow-soft transition hover:border-gold/40 hover:shadow-luxe"
+            className={`group relative flex flex-col overflow-hidden border border-gold/15 bg-card shadow-soft transition hover:border-gold/40 hover:shadow-luxe ${
+              s.image ? "md:col-span-2 lg:col-span-2 lg:row-span-2" : ""
+            }`}
             style={{ animationDelay: `${i * 80}ms` }}
           >
-            <span className="text-[11px] uppercase tracking-[0.35em] text-gold-dark">
-              Cacau Essence
-            </span>
-            <h3 className="mt-3 font-display text-2xl text-foreground">{s.name}</h3>
-            <p className="mt-2 text-xs uppercase tracking-[0.2em] text-gold">{s.tagline}</p>
-            <div className="gold-divider mt-5 h-px w-12" />
-            <p className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
-            <a
-              href={whatsappLink(s.message)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
-            >
-              Agendar pelo WhatsApp <span className="text-gold">→</span>
-            </a>
+            {s.image && (
+              <figure className="relative overflow-hidden">
+                <img
+                  src={s.image}
+                  alt={`${s.name} — iluminação Cacau Essence com ondas e pontos de luz`}
+                  loading="lazy"
+                  className="h-[420px] w-full object-cover transition-transform duration-[1200ms] group-hover:scale-105 lg:h-[560px]"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso/70 via-espresso/10 to-transparent" />
+                <figcaption className="absolute bottom-5 left-5 right-5 text-[11px] italic leading-relaxed text-primary-foreground/90">
+                  “{s.caption}”
+                </figcaption>
+              </figure>
+            )}
+            <div className="flex flex-1 flex-col p-8">
+              <span className="text-[11px] uppercase tracking-[0.35em] text-gold-dark">
+                Cacau Essence
+              </span>
+              <h3 className="mt-3 font-display text-2xl text-foreground">{s.name}</h3>
+              <p className="mt-2 text-xs uppercase tracking-[0.2em] text-gold">{s.tagline}</p>
+              <div className="gold-divider mt-5 h-px w-12" />
+              <p className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
+              <a
+                href={whatsappLink(s.message)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
+              >
+                Agendar pelo WhatsApp <span className="text-gold">→</span>
+              </a>
+            </div>
           </article>
         ))}
       </div>
