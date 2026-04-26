@@ -140,7 +140,7 @@ export const Services = () => (
                   A partir de <span className="text-gold">R$ 1.500</span>
                 </p>
                 <p className="mt-1 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                  ou 4x de R$ 375 sem juros
+                  ou 4x de R$ 375
                 </p>
               </div>
               {s.gallery && s.gallery.length > 0 && (
