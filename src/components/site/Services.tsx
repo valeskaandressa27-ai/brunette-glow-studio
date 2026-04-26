@@ -20,12 +20,12 @@ type Service = {
 const services: Service[] = [
   {
     name: "Cacau Iluminado",
-    tagline: "Naturalidade e baixa manutenção",
-    desc: "Busca um visual naturalmente sofisticado com o mínimo de agressão aos fios? Nosso Cacau Iluminado é perfeito para você. Criamos uma iluminação sutil e elegante, desenhada para crescer harmoniosamente, garantindo baixa manutenção e beleza por mais tempo — pode crescer livremente por até 1 ano sem necessidade de retoque.",
+    tagline: "Naturalidade e Saúde Capilar",
+    desc: "Busca um visual naturalmente sofisticado com o máximo de cuidado com os fios? Nosso Cacau Iluminado é o diferencial que você procura: uma iluminação elegante feita totalmente sem descolorante. Disponível em diversos tons para se adaptar perfeitamente ao seu estilo, ele garante um crescimento harmonioso e baixa manutenção — beleza por até 1 ano sem necessidade de retoque.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Cacau Iluminado e gostaria de saber mais detalhes e disponibilidade.",
     image: cacauIluminado,
     caption:
-      "Cacau Iluminado: reflexos acobreados sutis sobre base castanha, com brilho espelhado e movimento natural nas ondas.",
+      "Cacau Iluminado: iluminação natural sem descolorante sobre base castanha, com brilho espelhado e movimento natural nas ondas.",
   },
   {
     name: "Morena Alfajor",
