@@ -132,6 +132,17 @@ export const Services = () => (
               <p className="mt-2 text-xs uppercase tracking-[0.2em] text-gold">{s.tagline}</p>
               <div className="gold-divider mt-5 h-px w-12" />
               <p className="mt-5 flex-1 text-sm leading-relaxed text-muted-foreground">{s.desc}</p>
+              <div className="mt-6 border border-gold/25 bg-background/40 p-5">
+                <span className="text-[10px] uppercase tracking-[0.35em] text-gold-dark">
+                  Investimento
+                </span>
+                <p className="mt-2 font-display text-xl text-foreground">
+                  A partir de <span className="text-gold">R$ 1.500</span>
+                </p>
+                <p className="mt-1 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
+                  ou 12x de R$ 125 · 4x de R$ 375 sem juros
+                </p>
+              </div>
               {s.gallery && s.gallery.length > 0 && (
                 <div className="mt-8 border-t border-gold/15 pt-6">
                   <span className="text-[11px] uppercase tracking-[0.35em] text-gold-dark">
