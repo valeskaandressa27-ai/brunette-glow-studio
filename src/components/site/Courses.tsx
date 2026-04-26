@@ -12,7 +12,7 @@ const courses = [
     title: "Curso online",
     subtitle: "Técnica Cacau Iluminado",
     desc: "Aprenda a técnica que entrega iluminação natural, baixa manutenção e alto valor no atendimento.",
-    investment: "R$ 220,00 à vista ou 12x de R$ 22,75",
+    investment: "12x de R$ 22,75 ou R$ 220,00 à vista",
     cta: "Quero garantir minha vaga",
     href: KIWIFY_CHECKOUT_URL,
   },
@@ -32,13 +32,13 @@ export const Courses = () => (
       <div className="max-w-3xl">
         <span className="text-[11px] uppercase tracking-[0.4em] text-gold">Para profissionais · Vagas limitadas</span>
         <h2 className="mt-4 font-display text-4xl sm:text-5xl text-balance">
-          Curso Cacau Iluminado
+          Curso Completo Cacau Iluminado
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/70">
-          O Curso Completo Cacau Iluminado é ideal para cabeleireiros que desejam dominar uma técnica
-          moderna, natural e altamente rentável. Você aprenderá, passo a passo, como criar o efeito de
-          moreno iluminado utilizando apenas coloração, respeitando a base da cliente e garantindo um
-          resultado de tendência para 2025.
+          Ideal para cabeleireiros que desejam dominar uma técnica moderna, natural e altamente
+          rentável. Você vai aprender, passo a passo, como criar o efeito de moreno iluminado
+          utilizando apenas coloração, respeitando a base da cliente. Domine a técnica que é
+          tendência absoluta em 2025.
         </p>
       </div>
 
@@ -50,12 +50,12 @@ export const Courses = () => (
           </p>
         </div>
         <div className="border border-primary-foreground/10 bg-primary-foreground/[0.03] p-6">
-          <p className="text-[10px] uppercase tracking-[0.3em] text-gold">O que você vai aprender</p>
+          <p className="text-[10px] uppercase tracking-[0.3em] text-gold">O que você vai adquirir</p>
           <ul className="mt-4 space-y-3 text-sm leading-relaxed text-primary-foreground/70">
-            <li><span className="text-gold">✔ Diagnóstico preciso:</span> como escolher a melhor técnica para cada cabelo e preservar a saúde dos fios.</li>
-            <li><span className="text-gold">✔ Ferramentas e produtos:</span> guia completo de tudo o que é utilizado na aplicação.</li>
-            <li><span className="text-gold">✔ Tratamentos pré e pós-química:</span> técnicas para manter o brilho e a saúde do cabelo antes e depois do procedimento.</li>
-            <li><span className="text-gold">✔ Aplicação prática:</span> aula detalhada sobre a técnica do Cacau Iluminado com mescla de tons e naturalidade.</li>
+            <li><span className="text-gold">✔ Ferramentas e produtos:</span> guia completo das ferramentas e produtos utilizados para a aplicação da técnica e como implementar no seu salão.</li>
+            <li><span className="text-gold">✔ Diagnóstico:</span> entenda como escolher a melhor técnica para cada cabelo e como preservar a saúde dos fios com a química.</li>
+            <li><span className="text-gold">✔ Tratamento pré e pós-química:</span> aprenda na prática os tratamentos para manter a saúde, o brilho e a durabilidade da cor.</li>
+            <li><span className="text-gold">✔ Aplicação da técnica:</span> aula prática completa do "Cacau Iluminado", com mescla de tons e naturalidade.</li>
           </ul>
         </div>
       </div>
@@ -71,13 +71,16 @@ export const Courses = () => (
               <p className="mt-5 text-sm leading-relaxed text-primary-foreground/70">{course.desc}</p>
               {course.investment && (
                 <div className="mt-6 border border-gold/30 bg-primary-foreground/[0.04] p-5">
-                  <p className="text-[10px] uppercase tracking-[0.3em] text-gold">Oferta especial</p>
-                  <p className="mt-3 text-xs uppercase tracking-[0.2em] text-primary-foreground/50">
-                    Valor total do conteúdo: <span className="line-through">R$ 550,90</span>
+                  <p className="text-[10px] uppercase tracking-[0.3em] text-gold">Invista na sua carreira</p>
+                  <p className="mt-3 text-xs leading-relaxed text-primary-foreground/60">
+                    O valor estimado de tudo que você vai ter acesso é de{" "}
+                    <span className="line-through">R$ 550,90</span>.
                   </p>
                   <p className="mt-3 font-display text-2xl text-gold">{course.investment}</p>
-                  <p className="mt-4 text-[11px] leading-relaxed text-primary-foreground/70">
-                    <span className="text-gold">Garantia incondicional:</span> experimente por 7 dias. Se não gostar, devolvemos 100% do seu dinheiro, sem burocracia.
+                  <p className="mt-4 text-[10px] uppercase tracking-[0.3em] text-gold">7 dias de garantia</p>
+                  <p className="mt-3 text-[11px] leading-relaxed text-primary-foreground/70">
+                    Está inseguro(a)? Entre hoje para o curso e experimente! Se não gostar,
+                    devolvemos 100% do seu dinheiro dentro do prazo de 7 dias.
                   </p>
                 </div>
               )}
