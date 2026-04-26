@@ -1,4 +1,5 @@
 import { whatsappLink } from "@/lib/whatsapp";
+import cacauIluminado from "@/assets/cacau-iluminado.jpeg";
 import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
 import morenaAlfajor2 from "@/assets/morena-alfajor-2.jpeg";
 import beijinho from "@/assets/beijinho.jpeg";
@@ -7,8 +8,11 @@ const services = [
   {
     name: "Cacau Iluminado",
     tagline: "Naturalidade e baixa manutenção",
-    desc: "Iluminação feita sem descolorante, ideal para quem deseja brilho sutil, fios preservados e manutenção espaçada.",
+    desc: "A escolha ideal para quem busca naturalidade e sofisticação. Nossa técnica sem descolorante ilumina sutilmente o cabelo castanho, realçando o movimento das ondas com brilho intenso. Mínima agressão aos fios, baixíssima manutenção e pode crescer livremente por até 1 ano sem necessidade de retoque.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Cacau Iluminado e gostaria de saber mais detalhes e disponibilidade.",
+    image: cacauIluminado,
+    caption:
+      "Cacau Iluminado: A técnica sem descolorante que proporciona naturalidade, brilho intenso e sofisticação com mínima agressão aos fios e baixíssima manutenção.",
   },
   {
     name: "Morena Alfajor",
