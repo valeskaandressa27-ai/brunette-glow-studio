@@ -1,5 +1,6 @@
 import { whatsappLink } from "@/lib/whatsapp";
 import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
+import morenaAlfajor2 from "@/assets/morena-alfajor-2.jpeg";
 import beijinho from "@/assets/beijinho.jpeg";
 
 const services = [
@@ -12,11 +13,14 @@ const services = [
   {
     name: "Morena Alfajor",
     tagline: "Tons quentes com mescla de técnicas",
-    desc: "Método que combina nuances mel, douradas e quentes para um resultado iluminado, elegante e com profundidade.",
+    desc: "Para quem ama tons quentes e profundidade. Nossa técnica exclusiva combina descoloração suave e coloração para criar iluminação nos lugares certos, realçando o movimento natural dos fios com sofisticação.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Alfajor. Pode me passar mais informações e horários?",
     image: morenaAlfajor,
+    gallery: [morenaAlfajor2],
     caption:
       "O equilíbrio perfeito entre o quente e o natural. Ondas definidas com brilho acetinado e os 'pontos de luz' que realçam o rosto.",
+    galleryCaption:
+      "Morena Alfajor: A harmonia perfeita entre tons quentes e pontos de luz estratégicos, proporcionando um contraste sofisticado e um brilho intenso para cabelos castanhos.",
   },
   {
     name: "Morena Blend",
