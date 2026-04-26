@@ -2,6 +2,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 import cacauIluminado from "@/assets/cacau-iluminado.jpeg";
 import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
 import morenaAlfajor2 from "@/assets/morena-alfajor-2.jpeg";
+import morenaBlend from "@/assets/morena-blend.jpeg";
 import beijinho from "@/assets/beijinho.jpeg";
 
 const services = [
@@ -29,8 +30,11 @@ const services = [
   {
     name: "Morena Blend",
     tagline: "Tons frios e harmonia",
-    desc: "Iluminação sofisticada com equilíbrio entre contraste, profundidade e tons frios para morenas que buscam refinamento.",
+    desc: "Para quem se identifica com tons frios e busca uma iluminação em extrema harmonia com a base escura. Nossa técnica exclusiva 'Morena Blend' cria mechas em tons neutros que se fundem perfeitamente, proporcionando brilho e sofisticação sem perder a naturalidade.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Morena Blend. Pode me passar mais informações e horários?",
+    image: morenaBlend,
+    caption:
+      "Morena Blend: A harmonia perfeita entre tons frios e a profundidade do castanho. Uma técnica que proporciona iluminação na dose certa para um resultado sofisticado e equilibrado.",
   },
   {
     name: "Chocolate com Pimenta",
