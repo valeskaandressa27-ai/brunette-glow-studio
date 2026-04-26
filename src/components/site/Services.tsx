@@ -14,6 +14,7 @@ type Service = {
   caption?: string;
   gallery?: string[];
   galleryCaption?: string;
+  quoteOnRequest?: boolean;
 };
 
 const services: Service[] = [
@@ -43,6 +44,7 @@ const services: Service[] = [
     image: morenaBlend,
     caption:
       "Morena Blend: mescla impecável entre castanho profundo e pontos de luz suaves, com ondas movimentadas e brilho acetinado.",
+    quoteOnRequest: true,
   },
   {
     name: "Chocolate com Pimenta",
@@ -136,12 +138,20 @@ export const Services = () => (
                 <span className="text-[10px] uppercase tracking-[0.3em] text-gold-dark">
                   Investimento
                 </span>
-                <p className="mt-2 font-display text-xl text-foreground">
-                  A partir de <span className="text-gold">R$ 1.500</span>
-                </p>
-                <p className="mt-1 text-xs text-muted-foreground">
-                  ou 4x de R$ 375,00
-                </p>
+                {s.quoteOnRequest ? (
+                  <p className="mt-2 font-display text-xl text-foreground">
+                    <span className="text-gold">Valor sob consulta</span>
+                  </p>
+                ) : (
+                  <>
+                    <p className="mt-2 font-display text-xl text-foreground">
+                      A partir de <span className="text-gold">R$ 1.500</span>
+                    </p>
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      ou 4x de R$ 375,00
+                    </p>
+                  </>
+                )}
               </div>
               {s.gallery && s.gallery.length > 0 && (
                 <div className="mt-8 border-t border-gold/15 pt-6">
@@ -174,7 +184,7 @@ export const Services = () => (
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-foreground transition hover:text-gold"
               >
-                Agendar pelo WhatsApp <span className="text-gold">→</span>
+                {s.quoteOnRequest ? "Solicitar Orçamento" : "Agendar pelo WhatsApp"} <span className="text-gold">→</span>
               </a>
             </div>
           </article>
