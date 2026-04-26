@@ -1,5 +1,6 @@
 import { whatsappLink } from "@/lib/whatsapp";
 import morenaAlfajor from "@/assets/morena-alfajor.jpeg";
+import beijinho from "@/assets/beijinho.jpeg";
 
 const services = [
   {
@@ -34,6 +35,9 @@ const services = [
     tagline: "Loiros naturais com mel e dourado",
     desc: "Loiros luminosos e naturais para bases adequadas, com mel, dourado e raiz preservada para crescimento elegante.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Beijinho. Pode me passar mais informações e disponibilidade?",
+    image: beijinho,
+    caption:
+      "O resultado de um loiro dourado perfeito! Mescla suave entre tons de mel e loiro, com vibe praiana e natural — brilho extremo e cutículas seladas mesmo no clareamento.",
   },
 ];
 
