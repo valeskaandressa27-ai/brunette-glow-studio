@@ -1,7 +1,18 @@
 import { whatsappLink } from "@/lib/whatsapp";
 import beijinho from "@/assets/beijinho.jpeg";
 
-const services = [
+type Service = {
+  name: string;
+  tagline: string;
+  desc: string;
+  message: string;
+  image?: string;
+  caption?: string;
+  gallery?: string[];
+  galleryCaption?: string;
+};
+
+const services: Service[] = [
   {
     name: "Cacau Iluminado",
     tagline: "Naturalidade e baixa manutenção",
