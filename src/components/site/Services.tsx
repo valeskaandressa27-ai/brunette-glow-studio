@@ -7,6 +7,7 @@ import morenaBlend from "@/assets/morena-blend.jpeg";
 import morenaBlend2 from "@/assets/morena-blend-2.jpeg";
 import morenaBlend3 from "@/assets/morena-blend-3.jpeg";
 import beijinho from "@/assets/beijinho.jpeg";
+import chocolatePimenta from "@/assets/chocolate-pimenta.jpeg";
 
 const services = [
   {
@@ -48,8 +49,11 @@ const services = [
   {
     name: "Chocolate com Pimenta",
     tagline: "Acobreados e ruivos",
-    desc: "Assinatura para quem deseja personalidade, brilho intenso e tons acobreados marcantes, com manutenção mais frequente.",
+    desc: "Descubra o equilíbrio perfeito entre a profundidade do chocolate e o calor vibrante da pimenta. Este tratamento exclusivo de coloração e nutrição foi desenvolvido para criar um efeito de morena iluminada sofisticado, utilizando tons marrons ricos com reflexos acobreados que trazem luz e movimento aos fios. Além de realçar a cor, o procedimento sela as cutículas, proporcionando um brilho espelhado e uma textura sedosa inigualável.",
     message: "Oi! Vim pelo site 😊 Tenho interesse no Cacau Essence — Chocolate com Pimenta. Pode me explicar manutenção, valores e horários?",
+    image: chocolatePimenta,
+    caption:
+      "Chocolate com Pimenta: profundidade do marrom rico com reflexos acobreados vibrantes — brilho espelhado, movimento e cutículas seladas.",
   },
   {
     name: "Beijinho",
