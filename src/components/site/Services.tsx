@@ -137,20 +137,9 @@ export const Services = () => (
                 <span className="text-[10px] uppercase tracking-[0.3em] text-gold-dark">
                   Investimento
                 </span>
-                {s.quoteOnRequest ? (
-                  <p className="mt-2 font-display text-xl text-foreground">
-                    <span className="text-gold">Valor sob consulta</span>
-                  </p>
-                ) : (
-                  <>
-                    <p className="mt-2 font-display text-xl text-foreground">
-                      A partir de <span className="text-gold">R$ 1.500</span>
-                    </p>
-                    <p className="mt-1 text-xs text-muted-foreground">
-                      ou 4x de R$ 375,00
-                    </p>
-                  </>
-                )}
+                <p className="mt-2 font-display text-xl text-foreground">
+                  <span className="text-gold">Valor sob consulta</span>
+                </p>
               </div>
               {s.gallery && s.gallery.length > 0 && (
                 <div className="mt-8 border-t border-gold/15 pt-6">
