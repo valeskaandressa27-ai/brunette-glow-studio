@@ -1,7 +1,8 @@
 import { Laptop, Users } from "lucide-react";
 import { whatsappLink } from "@/lib/whatsapp";
 
-const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/btaihDh";
+const HOTMART_CHECKOUT_URL =
+  "https://pay.hotmart.com/L99600023P?off=2fd3wmqu&bid=1749748229174";
 
 const vipCourseMessage =
   "Oi! Vim pelo site 😊 Tenho interesse em Curso presencial/VIP e gostaria de agendar pelo WhatsApp.";
@@ -14,7 +15,7 @@ const courses = [
     desc: "Aprenda a técnica que entrega iluminação natural, baixa manutenção e alto valor no atendimento.",
     investment: "",
     cta: "Quero garantir minha vaga",
-    href: KIWIFY_CHECKOUT_URL,
+    href: HOTMART_CHECKOUT_URL,
   },
   {
     icon: Users,

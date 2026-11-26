@@ -42,7 +42,7 @@ export const Hero = () => (
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href="https://pay.kiwify.com.br/btaihDh"
+            href={"https://pay.hotmart.com/L99600023P?off=2fd3wmqu&bid=1749748229174"}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 border border-primary-foreground/40 px-8 py-4 text-sm uppercase tracking-[0.2em] text-primary-foreground transition hover:border-gold hover:text-gold"
