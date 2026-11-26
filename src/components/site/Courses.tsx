@@ -35,11 +35,13 @@ export const Courses = () => (
         <h2 className="mt-4 font-display text-4xl sm:text-5xl text-balance">
           Curso Completo Cacau Iluminado
         </h2>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/70">
+        <p className="mt-6 max-w-2xl text-balance text-base leading-relaxed text-primary-foreground/70">
           Ideal para cabeleireiros que desejam dominar uma técnica moderna, natural e altamente
           rentável. Você vai aprender, passo a passo, como criar o efeito de moreno iluminado
-          utilizando apenas coloração, respeitando a base da cliente. Domine a técnica que é
-          tendência absoluta em 2025.
+          utilizando apenas coloração, respeitando a base da cliente. Domine uma técnica moderna,
+          sofisticada e atemporal, alinhada às tendências da colorimetria e que promete continuar em
+          destaque nos próximos anos. Aprenda a criar resultados elegantes, naturais e altamente
+          valorizados pelas clientes.
         </p>
       </div>
 
